@@ -1,0 +1,6 @@
+{
+  "version": "1.0.14 Beta",
+  "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
+  "releaseNotes": "— Fixed mid-download update stalls & hostfxr.dll Bad Image errors\n— Auto-close & auto-launch app seamlessly after update finishes\n— Standalone full-screen blurred Software Update prompt & TitleBar badge\n— Live active-app FPS overlay toggle & 5m / 10m / Auto >80% RAM flush\n— Pure OpenGL+ GameLoop launch & freeze-free Safe GameLoop Close\n— Updated Library & Gaming Mode signature Lime Green (#D1FE29) UI",
+  "mandatory": false
+}
