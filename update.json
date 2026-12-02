@@ -1,6 +1,6 @@
 {
-  "version": "1.0.14 Beta",
+  "version": "1.0.15 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed mid-download update stalls & hostfxr.dll Bad Image errors\n— Auto-close & auto-launch app seamlessly after update finishes\n— Standalone full-screen blurred Software Update prompt & TitleBar badge\n— Live active-app FPS overlay toggle & 5m / 10m / Auto >80% RAM flush\n— Pure OpenGL+ GameLoop launch & freeze-free Safe GameLoop Close\n— Updated Library & Gaming Mode signature Lime Green (#D1FE29) UI",
+  "releaseNotes": "— Upgraded FPS Counter to deduplicated ETW DXGI/DxgKrnl hardware tracking (200ms response, <0.1% CPU)\n— Fixed double-counted FPS spikes on DirectX & OpenGL+ GameLoop\n— Smart RAM analysis & auto-flush subtitle with centered alignment\n— Standalone full-screen blurred Software Update prompt & TitleBar badge\n— Auto-close & auto-launch app seamlessly after update completes",
   "mandatory": false
 }
