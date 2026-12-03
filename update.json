@@ -1,6 +1,6 @@
 {
-  "version": "1.0.21 Beta",
+  "version": "1.0.23 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Zero-copy GPU DXGI Desktop Duplication FPS counter (works on OpenGL+ GameLoop)\n— Graceful Safe GameLoop Close (eliminates 'emulator was not properly started' popup)\n— 20-second Flush RAM cooldown with live countdown & automatic RAM trim\n— Dynamic Quick Launch GameLoop (-vm 100 OpenGL+) <-> Safe GameLoop Close\n— TitleBar green update pill with download icon & 'New Update Ready!'",
+  "releaseNotes": "— New Nvidia Optimization tab (Control Panel Tweaks, Enable NVIDIA Gaming Mode .nip profile, NVIDIA Shader Cache Purge, VGA Specification, Presets & Working Undo)\n— Permanent preset & toggle persistence across Advance Tweaks, Low-End PC, Unused Services & Nvidia Optimization\n— New Advance Tweaks: LargeSystemCache = 0, 1-Click Gaming DNS (1.1.1.1), Firewall GameLoop Auto-Update Blocker & optional VBS toggle\n— Auto RAM Flush every 5 min / 10 min / Auto mode\n— Upgraded Safe Junk Cleaner (NVIDIA DXCache/GLCache, GameLoop Shader Cache only, Temporary Internet Files; Downloads strictly protected)",
   "mandatory": false
 }
