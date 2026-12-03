@@ -1,6 +1,6 @@
 {
-  "version": "1.0.20 Beta",
+  "version": "1.0.21 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Upgraded FPS Counter to zero-copy GPU DXGI Desktop Duplication (works on OpenGL+ GameLoop & non-admin!)\n— Locked Flush RAM & Clear Shader Cache buttons until animation & memory trim finish\n— Instant background update check during app startup\n— TitleBar green pill with download icon, bump animation & 'New Update Ready!'\n— Dynamic Quick Launch GameLoop (-vm 100 OpenGL+) <-> Safe GameLoop Close",
+  "releaseNotes": "— Zero-copy GPU DXGI Desktop Duplication FPS counter (works on OpenGL+ GameLoop)\n— Graceful Safe GameLoop Close (eliminates 'emulator was not properly started' popup)\n— 20-second Flush RAM cooldown with live countdown & automatic RAM trim\n— Dynamic Quick Launch GameLoop (-vm 100 OpenGL+) <-> Safe GameLoop Close\n— TitleBar green update pill with download icon & 'New Update Ready!'",
   "mandatory": false
 }
