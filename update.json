@@ -1,6 +1,6 @@
 {
-  "version": "1.0.15 Beta",
+  "version": "1.0.18 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Upgraded FPS Counter to deduplicated ETW DXGI/DxgKrnl hardware tracking (200ms response, <0.1% CPU)\n— Fixed double-counted FPS spikes on DirectX & OpenGL+ GameLoop\n— Smart RAM analysis & auto-flush subtitle with centered alignment\n— Standalone full-screen blurred Software Update prompt & TitleBar badge\n— Auto-close & auto-launch app seamlessly after update completes",
+  "releaseNotes": "— Fixed Flush RAM & Clear Shader Cache repeated-click animation bug\n— Dynamic Quick Launch GameLoop (-vm 100 OpenGL+) <-> Safe GameLoop Close\n— Smooth transition & Done state when GameLoop launches or closes\n— Fixed Play Store & Play Games Not Installed badges\n— Upgraded ETW FPS counter & automatic app RAM trim",
   "mandatory": false
 }
