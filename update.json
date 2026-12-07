@@ -1,6 +1,6 @@
 {
-  "version": "1.0.34 Beta",
+  "version": "1.0.35 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed game auto-closing after applying in-game settings\n— Fixed multiplayer character rendering stability\n— Hidden extra unwanted system icons in Library\n— Fixed Dashboard layout overlap on low-end PCs & Update popup scroll",
+  "releaseNotes": "— Fixed two-way sync between Library In-Game Tuning and Engine PUBG In-Game Settings\n— Fixed brief freeze when closing the app\n— Fixed game auto-closing after applying in-game settings",
   "mandatory": false
 }
