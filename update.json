@@ -1,6 +1,6 @@
 {
-  "version": "1.0.29 Beta",
+  "version": "1.0.30 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Universal In-Place Active.sav Engine: automatically discovers every user's real Active.sav inside Android (/sdcard, /storage/emulated/0, /data/media/0 across Global/KR/VN/BGMI/China), pulls their OWN Active.sav, patches ALL FPS IntProperties to 8 (120 FPS) + Quality + Style in-place, unlocks read-only permissions, and pushes back (also works even when Resolution Lock is OFF)\n— Fixed Library Launch for Settings, Google Play Store & Google Play Games on all GameLoop versions (uses universal monkey/intent launcher with fallback, works both from cold start and when emulator is already running)",
+  "releaseNotes": "— GameLoop Engine Real Apply Audit & Fixes: fixed DisplayWidth/DisplayHeight vs RenderWidth/RenderHeight separation in Configs.db & Registry (no longer overwritten by Render Resolution), aligned PerformanceCpuCoreNum & PerformanceMemoryGb with SimulatorHardwareConfig on per-card Apply, and added real Windows OS AppCompatFlags (~ DISABLEDXMAXIMIZEDWINDOWEDMODE) for Disable Fullscreen Optimization on all GameLoop 7.0 EXEs\n— Includes all v1.0.29 Beta fixes: Universal In-Place Active.sav 120 FPS (all FPS=8) engine & reliable Play Store / Play Games / Settings launch",
   "mandatory": false
 }
