@@ -1,6 +1,6 @@
 {
-  "version": "1.0.31 Beta",
+  "version": "1.0.32 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Dashboard Low-End PC Layout Fix: shortened Gaming Requirements subtitle ('Playable • Hardware bottleneck') and enforced single-line display so Lag Fix Plan never overlaps the Library drawer arrow\n— Software Update Popup Polish: locked header & Download Software Update button in place so ONLY the 'What's included' release notes scroll, with clean right spacing so the scrollbar never overlaps text\n— Includes all v1.0.30 Beta fixes: GameLoop Engine real Apply fixes, Universal In-Place Active.sav 120 FPS (all FPS=8), and reliable Play Store / Play Games / Settings launch",
+  "releaseNotes": "— Fixed PUBG Mobile in-game graphics & 120 FPS settings not applying properly\n— Fixed game auto-exiting on first launch from Library\n— Apply In-Game Graphics button now locks after applying until a setting is changed",
   "mandatory": false
 }
