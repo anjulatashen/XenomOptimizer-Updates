@@ -1,6 +1,6 @@
 {
-  "version": "1.0.30 Beta",
+  "version": "1.0.31 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— GameLoop Engine Real Apply Audit & Fixes: fixed DisplayWidth/DisplayHeight vs RenderWidth/RenderHeight separation in Configs.db & Registry (no longer overwritten by Render Resolution), aligned PerformanceCpuCoreNum & PerformanceMemoryGb with SimulatorHardwareConfig on per-card Apply, and added real Windows OS AppCompatFlags (~ DISABLEDXMAXIMIZEDWINDOWEDMODE) for Disable Fullscreen Optimization on all GameLoop 7.0 EXEs\n— Includes all v1.0.29 Beta fixes: Universal In-Place Active.sav 120 FPS (all FPS=8) engine & reliable Play Store / Play Games / Settings launch",
+  "releaseNotes": "— Dashboard Low-End PC Layout Fix: shortened Gaming Requirements subtitle ('Playable • Hardware bottleneck') and enforced single-line display so Lag Fix Plan never overlaps the Library drawer arrow\n— Software Update Popup Polish: locked header & Download Software Update button in place so ONLY the 'What's included' release notes scroll, with clean right spacing so the scrollbar never overlaps text\n— Includes all v1.0.30 Beta fixes: GameLoop Engine real Apply fixes, Universal In-Place Active.sav 120 FPS (all FPS=8), and reliable Play Store / Play Games / Settings launch",
   "mandatory": false
 }
