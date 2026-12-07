@@ -1,6 +1,6 @@
 {
-  "version": "1.0.33 Beta",
+  "version": "1.0.34 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed 120 FPS & in-game graphics settings not applying on some PCs\n— Fixed game auto-exiting on first launch from Library\n— Apply In-Game Graphics button now locks after applying until a setting is changed",
+  "releaseNotes": "— Fixed game auto-closing after applying in-game settings\n— Fixed multiplayer character rendering stability\n— Hidden extra unwanted system icons in Library\n— Fixed Dashboard layout overlap on low-end PCs & Update popup scroll",
   "mandatory": false
 }
