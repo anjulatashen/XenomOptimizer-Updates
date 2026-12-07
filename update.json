@@ -1,6 +1,6 @@
 {
-  "version": "1.0.28 Beta",
+  "version": "1.0.29 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Critical Hotfix: Fixed PUBG Mobile randomly auto-closing after clicking Apply in In-Game Settings (removed background force-stop polling loop & disabled post-launch force-stop on GameLoop 7.0)\n— Critical Hotfix: Fixed Apply In-Game Graphics hanging on 'Injecting...' when GameLoop is closed (instant <100ms apply when closed, fast 1-second live push when running)\n— Android 11+/12+ Scoped Storage Active.sav Push Fix: added 2-stage reliable ADB push (/data/local/tmp + su/sh fallback) so Active.sav 120 FPS (all FPS=8), Graphics & Style apply cleanly on ALL users' PCs across GameLoop 7.0 & Legacy versions",
+  "releaseNotes": "— Universal In-Place Active.sav Engine: automatically discovers every user's real Active.sav inside Android (/sdcard, /storage/emulated/0, /data/media/0 across Global/KR/VN/BGMI/China), pulls their OWN Active.sav, patches ALL FPS IntProperties to 8 (120 FPS) + Quality + Style in-place, unlocks read-only permissions, and pushes back (also works even when Resolution Lock is OFF)\n— Fixed Library Launch for Settings, Google Play Store & Google Play Games on all GameLoop versions (uses universal monkey/intent launcher with fallback, works both from cold start and when emulator is already running)",
   "mandatory": false
 }
