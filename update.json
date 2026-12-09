@@ -1,6 +1,6 @@
 {
-  "version": "1.0.36 Beta",
+  "version": "1.0.37 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed missing walls and character rendering glitches in PUBG Mobile matches on GameLoop 7.0\n— Fixed GameLoop 7.0 startup crash (Error 110912) and improved Vulkan & OpenGL stability\n— Updated OpenGL sharpening/FSR pack, smooth keymapping presets, and Hold Shift to Sprint option for GameLoop 7.0\n— Added Clean Android Disk tool and automatic startup self-repair for existing installations",
+  "releaseNotes": "— Added one-click Fix Render Bug repair tool in GameLoop Engine Control to clean legacy files & shader cache\n— Added Custom Display Resolution support while keeping Render Resolution independent\n— Added automatic keymapping preset & aspect-ratio adaptation for custom display resolutions\n— Includes all GameLoop 7.0 Vulkan, OpenGL sharpening & startup stability fixes",
   "mandatory": false
 }
