@@ -1,6 +1,6 @@
 {
-  "version": "1.0.35 Beta",
+  "version": "1.0.36 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed two-way sync between Library In-Game Tuning and Engine PUBG In-Game Settings\n— Fixed brief freeze when closing the app\n— Fixed game auto-closing after applying in-game settings",
+  "releaseNotes": "— Fixed missing walls and character rendering glitches in PUBG Mobile matches on GameLoop 7.0\n— Fixed GameLoop 7.0 startup crash (Error 110912) and improved Vulkan & OpenGL stability\n— Updated OpenGL sharpening/FSR pack, smooth keymapping presets, and Hold Shift to Sprint option for GameLoop 7.0\n— Added Clean Android Disk tool and automatic startup self-repair for existing installations",
   "mandatory": false
 }
