@@ -1,6 +1,6 @@
 {
-  "version": "1.0.37 Beta",
+  "version": "1.0.38 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added one-click Fix Render Bug repair tool in GameLoop Engine Control to clean legacy files & shader cache\n— Added Custom Display Resolution support while keeping Render Resolution independent\n— Added automatic keymapping preset & aspect-ratio adaptation for custom display resolutions\n— Includes all GameLoop 7.0 Vulkan, OpenGL sharpening & startup stability fixes",
+  "releaseNotes": "— Fixed GameLoop 7.0 custom CPU Core & 8–12 GB RAM allocation and auto-closed background App Market bloat\n— Added dedicated Xenom Gaming Boost & NVIDIA Power Booster cards for GameLoop 7.0 with automatic backup & exact restore on toggle off\n— Added GameLoop 7.0 (64-bit) vs Legacy (32-bit) mode in NVIDIA Optimization tab + Disable Windows MPO tweak\n— Optimized FPS Overlay and background telemetry polling for ultra-low CPU & RAM usage",
   "mandatory": false
 }
