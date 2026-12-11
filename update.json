@@ -1,6 +1,6 @@
 {
-  "version": "1.0.39 Beta",
+  "version": "1.0.40 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added per-item Hyper-V, VBS, Sandbox/WSL, Core Isolation & Boot Hypervisor toggles with 1-Click Disable All button\n— Added 'Please turn off Hyper-V' launch guard popup with Cancel & Disable Hyper-V direct navigation\n— Fixed fresh Windows 11 Hyper-V / HvHost detection & eliminated infinite restart loop\n— Updated Xenom Gaming Boost safe VM CPU quantum (0x18) & Above-Normal emulator priority",
+  "releaseNotes": "— Redesigned Software Update progress modal with smooth 3-stage animation, rounded capsule segments & synced arrow indicator\n— Fixed VBS & Credential Guard toggle reliability on Windows 11 24H2 (64-bit registry + reg.exe fallback)\n— Cleaned up Disable Hyper-V, VBS & Memory Integrity card UI",
   "mandatory": false
 }
