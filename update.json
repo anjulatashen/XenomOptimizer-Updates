@@ -1,6 +1,6 @@
 {
-  "version": "1.0.40 Beta",
+  "version": "1.0.41 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Redesigned Software Update progress modal with smooth 3-stage animation, rounded capsule segments & synced arrow indicator\n— Fixed VBS & Credential Guard toggle reliability on Windows 11 24H2 (64-bit registry + reg.exe fallback)\n— Cleaned up Disable Hyper-V, VBS & Memory Integrity card UI",
+  "releaseNotes": "— Eliminated idle CPU spikes & constant 3.5% GPU usage (lazy-mounted modals & Library drawer, visibility-gated animations, optimized RAM flush scheduler)\n— Fixed GPU Usage accuracy across NVIDIA, AMD & Intel using pure user-mode Windows PDH (matches Task Manager, 0% BSOD risk)\n— Fixed stale 1.0.21 update prompt bug & added Re-Scan shimmer skeletons to all bottom Dashboard cards",
   "mandatory": false
 }
