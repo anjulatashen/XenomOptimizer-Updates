@@ -1,6 +1,6 @@
 {
-  "version": "1.0.42 Beta",
+  "version": "1.0.43 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed false-positive 'Please turn off Hyper-V' launch block using real kernel HypervisorPresent & VBS checks\n— Redesigned Hyper-V launch guard popup with sleek dark theme and white primary button\n— Polished Dashboard Re-Scan shimmer skeleton bars to match real card widths",
+  "releaseNotes": "— Upgraded app updater to 8-stream parallel HTTP Range downloader (6x-8x faster downloads at full internet speed)\n— Smart GameLoop 7.0 launch diagnostics: shows exact cause (BIOS Virtualization OFF, Memory Integrity / VBS, Hyper-V, or Restart Required)",
   "mandatory": false
 }
