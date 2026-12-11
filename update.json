@@ -1,6 +1,6 @@
 {
-  "version": "1.0.38 Beta",
+  "version": "1.0.39 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed GameLoop 7.0 custom CPU Core & 8–12 GB RAM allocation and auto-closed background App Market bloat\n— Added dedicated Xenom Gaming Boost & NVIDIA Power Booster cards for GameLoop 7.0 with automatic backup & exact restore on toggle off\n— Added GameLoop 7.0 (64-bit) vs Legacy (32-bit) mode in NVIDIA Optimization tab + Disable Windows MPO tweak\n— Optimized FPS Overlay and background telemetry polling for ultra-low CPU & RAM usage",
+  "releaseNotes": "— Added per-item Hyper-V, VBS, Sandbox/WSL, Core Isolation & Boot Hypervisor toggles with 1-Click Disable All button\n— Added 'Please turn off Hyper-V' launch guard popup with Cancel & Disable Hyper-V direct navigation\n— Fixed fresh Windows 11 Hyper-V / HvHost detection & eliminated infinite restart loop\n— Updated Xenom Gaming Boost safe VM CPU quantum (0x18) & Above-Normal emulator priority",
   "mandatory": false
 }
