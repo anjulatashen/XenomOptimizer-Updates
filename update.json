@@ -1,6 +1,6 @@
 {
-  "version": "1.0.41 Beta",
+  "version": "1.0.42 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Eliminated idle CPU spikes & constant 3.5% GPU usage (lazy-mounted modals & Library drawer, visibility-gated animations, optimized RAM flush scheduler)\n— Fixed GPU Usage accuracy across NVIDIA, AMD & Intel using pure user-mode Windows PDH (matches Task Manager, 0% BSOD risk)\n— Fixed stale 1.0.21 update prompt bug & added Re-Scan shimmer skeletons to all bottom Dashboard cards",
+  "releaseNotes": "— Fixed false-positive 'Please turn off Hyper-V' launch block using real kernel HypervisorPresent & VBS checks\n— Redesigned Hyper-V launch guard popup with sleek dark theme and white primary button\n— Polished Dashboard Re-Scan shimmer skeleton bars to match real card widths",
   "mandatory": false
 }
