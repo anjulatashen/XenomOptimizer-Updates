@@ -1,6 +1,6 @@
 {
-  "version": "1.0.49 Beta",
+  "version": "1.0.50 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Dashboard Hardware Cards: locked consistent card height (MinHeight 232px) across 1-drive, 2-drive, and 3+ drive systems so cards never shrink vertically\n— 2-Drive Storage Card: auto-stretches both drive tiles uniformly to cleanly fill the full card height",
+  "releaseNotes": "— Legacy GameLoop Engine (Global 32-bit / 64-bit / Chinese / VNG): added Custom Display Resolution (Width × Height) option with automatic even-pixel clamping and full registry sync (VMResWidth/Height, ResolutionWidth/Height, ClientWidth/Height, ContentWidth/Height)\n— Auto-detects existing custom resolutions from GameLoop registry on startup and persists custom Width × Height across restarts",
   "mandatory": false
 }
