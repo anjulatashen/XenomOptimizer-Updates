@@ -1,6 +1,6 @@
 {
-  "version": "1.0.48 Beta",
+  "version": "1.0.49 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed Official GameLoop Uninstaller (Step 1): dynamically parses Windows UninstallString with full command-line arguments across HKLM 64-bit, 32-bit, and HKCU\n— Dynamically detects custom GameLoop 7.0 & Legacy install paths (including C:\\Program Files\\Tencent\\GameLoop) and monitors GameLoopInstaller uninstall wizards",
+  "releaseNotes": "— Dashboard Hardware Cards: locked consistent card height (MinHeight 232px) across 1-drive, 2-drive, and 3+ drive systems so cards never shrink vertically\n— 2-Drive Storage Card: auto-stretches both drive tiles uniformly to cleanly fill the full card height",
   "mandatory": false
 }
