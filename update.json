@@ -1,6 +1,6 @@
 {
-  "version": "1.0.47 Beta",
+  "version": "1.0.48 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed GameLoop 7.0 keymapping auto-switch on Render Resolution change & launch (respects Resolution Lock OFF/ON)\n— Automatically cleans stale/stretched GL FINAL & duplicate presets, ensures all 4 clean 16:9 Xenom presets (720P/1080P/2K/4K), syncs logged-in + unlogin accounts, and refreshes Configs.db.bak after keymap write",
+  "releaseNotes": "— Fixed Official GameLoop Uninstaller (Step 1): dynamically parses Windows UninstallString with full command-line arguments across HKLM 64-bit, 32-bit, and HKCU\n— Dynamically detects custom GameLoop 7.0 & Legacy install paths (including C:\\Program Files\\Tencent\\GameLoop) and monitors GameLoopInstaller uninstall wizards",
   "mandatory": false
 }
