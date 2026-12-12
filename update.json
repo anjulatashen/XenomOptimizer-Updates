@@ -1,6 +1,6 @@
 {
-  "version": "1.0.45 Beta",
+  "version": "1.0.46 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— New dedicated Xenom Boost tab with Xenom logo icon, smooth entrance animation, and 1-click CPU Turbo Boost Unlocker (Ryzen / Intel)\n— Moved Hyper-V / VBS Permanent Disable & BIOS Virtualization status card into Xenom Boost\n— Filtered Android system utility apps (PackageInstaller, PermissionController, etc.) out of the Library view",
+  "releaseNotes": "— Adaptive Dashboard Storage card: matches CPU/Memory/GPU metric layout for 1-drive PCs, enlarged roomier drive cards for 2-drive PCs, and compact scrollable list for 3+ drives",
   "mandatory": false
 }
