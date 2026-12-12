@@ -1,6 +1,6 @@
 {
-  "version": "1.0.46 Beta",
+  "version": "1.0.47 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Adaptive Dashboard Storage card: matches CPU/Memory/GPU metric layout for 1-drive PCs, enlarged roomier drive cards for 2-drive PCs, and compact scrollable list for 3+ drives",
+  "releaseNotes": "— Fixed GameLoop 7.0 keymapping auto-switch on Render Resolution change & launch (respects Resolution Lock OFF/ON)\n— Automatically cleans stale/stretched GL FINAL & duplicate presets, ensures all 4 clean 16:9 Xenom presets (720P/1080P/2K/4K), syncs logged-in + unlogin accounts, and refreshes Configs.db.bak after keymap write",
   "mandatory": false
 }
