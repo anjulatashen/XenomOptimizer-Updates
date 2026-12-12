@@ -1,6 +1,6 @@
 {
-  "version": "1.0.44 Beta",
+  "version": "1.0.45 Beta",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Permanent Windows 11 Group Policy lock for VBS/Hyper-V + 3-dot loading animations & BIOS Virtualization status card\n— Fixed Custom Resolution keymapping resets, duplicate keymap presets, and Resolution Lock OFF/ON auto-sync\n— Redesigned GameLoop Engine & Display cards with tactile filled-pill sliders, auto-detected NVIDIA edition badge, and polished Dashboard/Hub animations",
+  "releaseNotes": "— New dedicated Xenom Boost tab with Xenom logo icon, smooth entrance animation, and 1-click CPU Turbo Boost Unlocker (Ryzen / Intel)\n— Moved Hyper-V / VBS Permanent Disable & BIOS Virtualization status card into Xenom Boost\n— Filtered Android system utility apps (PackageInstaller, PermissionController, etc.) out of the Library view",
   "mandatory": false
 }
