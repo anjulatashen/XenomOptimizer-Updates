@@ -1,6 +1,6 @@
 {
-  "version": "1.1.0",
+  "version": "1.1.1",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Dashboard Storage Shimmer Skeleton: now dynamically adapts to the exact number of physical drives (1-drive metric skeleton matching CPU/Memory/GPU, 2-drive stretched dual tiles, or 3+ drive compact tiles)\n— Instant Drive Count Pre-Detection: detects fixed drive count immediately on startup so even the very first scan animation matches your PC's storage layout",
+  "releaseNotes": "— Fixed DPC_WATCHDOG_VIOLATION (0x133) BSOD on GameLoop 7.0 relaunch: uses graceful GLABoxManage VM poweroff + kernel cooldown instead of hard-killing GLABoxHeadless\n— Removed unsafe Dynamic Tick BCD tweak and added automatic startup cleanup for 'disabledynamictick' overrides\n— GameLoop Smoothness Upgrades: fixed GLABoxHeadless priority (AboveNormal instead of High), added Smart CPU Core Pinning (Core 0 Free), Windows 11 Zero Power Throttling (EcoQoS OFF), and scoped 1ms Precision Game Timer\n— Removed 6 duplicate Windows Advanced Tweaks from GameLoop Optimizer Slide 2 to eliminate cross-tab toggle conflicts\n— Fixed Backup & Restore page UI freeze with virtualized ListBox, async loading, and automatic 200-session cap",
   "mandatory": false
 }
