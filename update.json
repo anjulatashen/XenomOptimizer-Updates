@@ -1,6 +1,6 @@
 {
-  "version": "1.1.7",
+  "version": "1.1.8",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Real NVIDIA Driver Settings (DRS) API support via nvapi64.dll: NVIDIA Optimizer tweaks (Power Management, Texture Filtering, Low Latency Mode, Threaded Optimization, Shader Cache Size, G-SYNC) and GameLoop .nip profiles now apply directly to NVIDIA Control Panel\n— Added dedicated Uninstall.exe with Xenom icon & automatic Windows Settings -> Installed Apps registration\n— Fixed Library ghost detection when no GameLoop is installed (hides FX File Explorer and marks PUBG MOBILE / Play Store / Play Games as Not Installed)",
+  "releaseNotes": "— Fixed fresh-install invisible character body/render bug: defaulted FxaaEnabled & NVIDIA Driver Picture Overrides (FXAA, AF 16x, High Perf Texture, Force VSync Off) to OFF so new installs never force driver FXAA/AF16x on OpenGL\n— Synced FxaaEnabled strictly with Smart Scaling (FSR 1 + AA) on read/write\n— Upgraded Fix Render Bug to also clear poisoned NVIDIA DRS FXAA/AF16x overrides without locking the Engine UI after Configs.db reset",
   "mandatory": false
 }
