@@ -1,6 +1,6 @@
 {
-  "version": "1.1.5",
+  "version": "1.1.6",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Renamed toggle to Resolution Unlock (Enable Custom Display Resolution) with clean OFF behavior preserving Render Resolution\n— Fixed Keymapping auto-apply across both unlogin and logged-in GameLoop accounts (follows GameLoop Display Resolution when unlocked, or Render Resolution when locked, even right after a fresh Configs.db reset)",
+  "releaseNotes": "— Smart Scaling (OpenGL) 3-mode FXAA sync: Off (Native) -> upscale=0 & fxaa=0, FSR 1 -> upscale=1 & fxaa=0, FSR 1 + AA -> upscale=1 & fxaa=1\n— Added staged Graceful Safe Close for all legacy GameLoop editions (Global 32-bit, Global 64-bit, Chinese / TxGameAssistant AOW): cleanly closes Emulator UI & flushes aow_exe.exe disk cache first, then closes AppMarket & stops QMEmulatorService",
   "mandatory": false
 }
