@@ -1,6 +1,6 @@
 {
-  "version": "1.1.4",
+  "version": "1.1.5",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed GameLoop 7.0 OpenGL HDR 120 invisible character body / missing walls render bug (fixed Configs.db clarity scale, clean minimal SQLite triggers, zero-BOM com.tencent.ig.conf, and upgraded Fix Render Bug with clean Configs.db reset)\n— Fixed GameLoop 7.0 Auto-Maximize completely (show_maximum=false) and exact Resolution Lock ON/OFF window sizing\n— Fixed GameLoop FPS Limit dropdown resetting to 240 FPS when 120 FPS is selected\n— Protected native GameLoop 7.0.192.0 renderer\\libGLESv2.dll from older bundled overwrites",
+  "releaseNotes": "— Renamed toggle to Resolution Unlock (Enable Custom Display Resolution) with clean OFF behavior preserving Render Resolution\n— Fixed Keymapping auto-apply across both unlogin and logged-in GameLoop accounts (follows GameLoop Display Resolution when unlocked, or Render Resolution when locked, even right after a fresh Configs.db reset)",
   "mandatory": false
 }
