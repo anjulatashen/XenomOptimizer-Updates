@@ -1,6 +1,6 @@
 {
-  "version": "1.1.9",
+  "version": "1.1.10",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added GameLoop Doctor with Hold to Fix tools\n— Upgraded Engine header with animated Read Settings & Apply All\n— UI animations & layout polish",
+  "releaseNotes": "— Redesigned GameLoop Engine with frosted-glass swipeable sheets\n— Added tactile FPS Limit slider bar & unified Display layout\n— Visual polish & smooth animations",
   "mandatory": false
 }
