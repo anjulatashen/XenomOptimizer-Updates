@@ -1,6 +1,6 @@
 {
-  "version": "1.1.13",
+  "version": "1.1.14",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added native GameLoop Display Frame Rate toggle\n— Removed third-party overlay/benchmark & redundant FXAA toggle\n— Fixed Apply All Done stuck bug & matched 3-dot wave animation",
+  "releaseNotes": "— Fixed rendering bugs & improved OpenGL stability\n— Upgraded renderer integrity verification",
   "mandatory": false
 }
