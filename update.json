@@ -1,6 +1,6 @@
 {
-  "version": "1.1.11",
+  "version": "1.1.12",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Redesigned GameLoop Engine with frosted-glass swipeable sheets\n— Added tactile FPS Limit slider bar & unified Display layout\n— Visual polish & smooth animations",
+  "releaseNotes": "— Refined frosted-glass sheets & smooth background blur\n— Handle hover highlight & clean Read Settings button",
   "mandatory": false
 }
