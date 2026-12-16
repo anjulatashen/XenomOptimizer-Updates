@@ -1,6 +1,6 @@
 {
-  "version": "1.1.8",
+  "version": "1.1.9",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed fresh-install invisible character body/render bug: defaulted FxaaEnabled & NVIDIA Driver Picture Overrides (FXAA, AF 16x, High Perf Texture, Force VSync Off) to OFF so new installs never force driver FXAA/AF16x on OpenGL\n— Synced FxaaEnabled strictly with Smart Scaling (FSR 1 + AA) on read/write\n— Upgraded Fix Render Bug to also clear poisoned NVIDIA DRS FXAA/AF16x overrides without locking the Engine UI after Configs.db reset",
+  "releaseNotes": "— Added GameLoop Doctor with Hold to Fix tools\n— Upgraded Engine header with animated Read Settings & Apply All\n— UI animations & layout polish",
   "mandatory": false
 }
