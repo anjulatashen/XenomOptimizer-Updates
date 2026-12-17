@@ -1,6 +1,6 @@
 {
-  "version": "1.1.14",
+  "version": "1.1.15",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed rendering bugs & improved OpenGL stability\n— Upgraded renderer integrity verification",
+  "releaseNotes": "— Added Quick Render Repair & Deep Render Reset in GameLoop Doctor\n— Fixed Vulkan crash & 1st-try Keymapping apply\n— Upgraded KeyMapping tab & Engine glass UI with tactile sliders",
   "mandatory": false
 }
