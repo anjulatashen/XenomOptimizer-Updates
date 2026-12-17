@@ -1,6 +1,6 @@
 {
-  "version": "1.1.15",
+  "version": "1.1.16",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Quick Render Repair & Deep Render Reset in GameLoop Doctor\n— Fixed Vulkan crash & 1st-try Keymapping apply\n— Upgraded KeyMapping tab & Engine glass UI with tactile sliders",
+  "releaseNotes": "— Redesigned PUBG Mobile In-Game Settings UI with pill sliders & animated Apply\n— Fixed accidental dropdown value changes & added slider hairline morph\n— Polished sidebar avatar animation, solid Home icon & Deep Uninstaller entrance",
   "mandatory": false
 }
