@@ -1,6 +1,6 @@
 {
-  "version": "1.1.16",
+  "version": "1.1.17",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Redesigned PUBG Mobile In-Game Settings UI with pill sliders & animated Apply\n— Fixed accidental dropdown value changes & added slider hairline morph\n— Polished sidebar avatar animation, solid Home icon & Deep Uninstaller entrance",
+  "releaseNotes": "— Redesigned GameLoop Optimizer & Frame Gen UI with Preset Selector & animated Apply All\n— Added Read Settings scan, rolling FPS counter & 120 FPS feedback on PUBG In-Game Settings\n— Improved Deep Render Reset with automatic clean emulator init & boost auto-sync on launch",
   "mandatory": false
 }
