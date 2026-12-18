@@ -1,6 +1,6 @@
 {
-  "version": "1.1.17",
+  "version": "1.1.18",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Redesigned GameLoop Optimizer & Frame Gen UI with Preset Selector & animated Apply All\n— Added Read Settings scan, rolling FPS counter & 120 FPS feedback on PUBG In-Game Settings\n— Improved Deep Render Reset with automatic clean emulator init & boost auto-sync on launch",
+  "releaseNotes": "— Fixed renderer asset packaging in published builds\n— Fixed Deep Render Reset so normal launches restore renderer files properly",
   "mandatory": false
 }
