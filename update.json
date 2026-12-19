@@ -1,6 +1,6 @@
 {
-  "version": "1.1.19",
+  "version": "1.1.20",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added 4 Rendering Engine modes: Auto, Vulkan, OpenGL (Native), and OpenGL +\n— Automatically enables/disables Smart Scaling, CAS Sharpening, V-Sync & Async OpenGL per engine\n— Cleaner Picture & Smart Scaling labels with seamless engine mode migration",
+  "releaseNotes": "— Full compatibility with the latest GameLoop 7.0 update (Graphics Auto/Smooth/Balanced/HD & exact FPS sync up to 300 FPS)\n— Smoother Apply All & Read Settings wave animations with zero UI stutter\n— Improved PUBG Mobile in-game settings apply flow and updated graphics renderer libraries",
   "mandatory": false
 }
