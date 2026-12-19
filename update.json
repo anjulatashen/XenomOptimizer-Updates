@@ -1,6 +1,6 @@
 {
-  "version": "1.1.18",
+  "version": "1.1.19",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed renderer asset packaging in published builds\n— Fixed Deep Render Reset so normal launches restore renderer files properly",
+  "releaseNotes": "— Added 4 Rendering Engine modes: Auto, Vulkan, OpenGL (Native), and OpenGL +\n— Automatically enables/disables Smart Scaling, CAS Sharpening, V-Sync & Async OpenGL per engine\n— Cleaner Picture & Smart Scaling labels with seamless engine mode migration",
   "mandatory": false
 }
