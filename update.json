@@ -1,6 +1,6 @@
 {
-  "version": "1.1.21",
+  "version": "1.1.22",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed invisible character body bug in OpenGL and OpenGL + modes across restarts\n— Automatic OpenGL shader cache refresh on launch for clean, stable rendering\n— Improved OpenGL backend compatibility with GameLoop 7.0",
+  "releaseNotes": "— Fixed Vulkan lag caused by automatic 2x internal scaling when Scene Scaling is Off\n— Restricted Async OpenGL (Adreno 830) to OpenGL + mode only for cleaner native OpenGL rendering\n— Improved launch stability across Auto, Vulkan, OpenGL, and OpenGL + modes",
   "mandatory": false
 }
