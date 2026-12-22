@@ -1,6 +1,6 @@
 {
-  "version": "1.1.22",
+  "version": "1.1.23",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed Vulkan lag caused by automatic 2x internal scaling when Scene Scaling is Off\n— Restricted Async OpenGL (Adreno 830) to OpenGL + mode only for cleaner native OpenGL rendering\n— Improved launch stability across Auto, Vulkan, OpenGL, and OpenGL + modes",
+  "releaseNotes": "— Added automatic Clean Engine-Switch Reset with warm shader cache on normal launches\n— Redesigned System Information with a live PC Health & GameLoop Diagnostics panel\n— Added Check for Updates & Previous Versions rollback in Settings\n— Synced Quick Engine card with all 4 modes, fixed Custom Display Resolution & Download button UI",
   "mandatory": false
 }
