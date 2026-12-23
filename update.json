@@ -1,6 +1,6 @@
 {
-  "version": "1.1.23",
+  "version": "1.1.24",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added automatic Clean Engine-Switch Reset with warm shader cache on normal launches\n— Redesigned System Information with a live PC Health & GameLoop Diagnostics panel\n— Added Check for Updates & Previous Versions rollback in Settings\n— Synced Quick Engine card with all 4 modes, fixed Custom Display Resolution & Download button UI",
+  "releaseNotes": "— Added Colorblind Mode & redesigned In-Game Graphics cards with frosted glass style previews\n— Added Start with Windows & Keep in Taskbar when minimized options in Settings\n— Refined Frame Rate slider with 144 FPS locked preview & precision thumb hover\n— Improved Settings update/rollback layout & System Information diagnostics",
   "mandatory": false
 }
