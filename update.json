@@ -1,6 +1,6 @@
 {
-  "version": "1.1.24",
+  "version": "1.1.25",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Colorblind Mode & redesigned In-Game Graphics cards with frosted glass style previews\n— Added Start with Windows & Keep in Taskbar when minimized options in Settings\n— Refined Frame Rate slider with 144 FPS locked preview & precision thumb hover\n— Improved Settings update/rollback layout & System Information diagnostics",
+  "releaseNotes": "— Fixed OpenGL & OpenGL + invisible character body bug on HDR & 120 FPS presets\n— Updated Nuclear Clean to fully remove GameLoop 7.0 folders, processes & services\n— Fixed App Drawer uninstall to also clear leftover GameLoop 7.0 app icon caches",
   "mandatory": false
 }
