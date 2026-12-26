@@ -1,6 +1,6 @@
 {
-  "version": "1.1.25",
+  "version": "1.1.26",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed OpenGL & OpenGL + invisible character body bug on HDR & 120 FPS presets\n— Updated Nuclear Clean to fully remove GameLoop 7.0 folders, processes & services\n— Fixed App Drawer uninstall to also clear leftover GameLoop 7.0 app icon caches",
+  "releaseNotes": "— Added Running & Closing status indicators with Safe Close confirmation popup (10s auto-close countdown) in Library\n— Added dynamic Restart PUBGM & Clear Shader Cache toggle for GameLoop 7.0 plus Target App Close button\n— Fixed GameLoop 7.0 RAM display sync and significantly reduced Library tab RAM usage",
   "mandatory": false
 }
