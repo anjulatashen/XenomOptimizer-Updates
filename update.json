@@ -1,6 +1,6 @@
 {
-  "version": "1.1.26",
+  "version": "1.1.27",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Running & Closing status indicators with Safe Close confirmation popup (10s auto-close countdown) in Library\n— Added dynamic Restart PUBGM & Clear Shader Cache toggle for GameLoop 7.0 plus Target App Close button\n— Fixed GameLoop 7.0 RAM display sync and significantly reduced Library tab RAM usage",
+  "releaseNotes": "— Added smooth spring-sliding animations to In-Game Graphics Quality, Style, and Advanced Graphics controls\n— Refined Style card dark glass bar and optimized thumbnail & animation RAM usage for zero idle overhead",
   "mandatory": false
 }
