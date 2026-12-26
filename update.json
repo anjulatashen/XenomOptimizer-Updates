@@ -1,6 +1,6 @@
 {
-  "version": "1.1.27",
+  "version": "1.1.28",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added smooth spring-sliding animations to In-Game Graphics Quality, Style, and Advanced Graphics controls\n— Refined Style card dark glass bar and optimized thumbnail & animation RAM usage for zero idle overhead",
+  "releaseNotes": "— Fixed GameLoop 7.0 KeyMapping presets showing (720P) suffix after the latest GameLoop update\n— Improved GameLoop 7.0 preset syncing and automatic duplicate preset cleanup",
   "mandatory": false
 }
