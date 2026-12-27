@@ -1,6 +1,6 @@
 {
-  "version": "1.1.30",
+  "version": "1.1.31",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Vulkan + rendering mode with DXGI Layered Swapchain, Direct Flip, 120 FPS Frame Pacer, Adaptive V-Sync & Low Latency tuning\n— Added V-Sync 120 Hz Lock toggle for >120 Hz monitors with seamless Custom Resolution coordination\n— Added smooth zero-idle sliding animation to the Quick / 5 Min / 10 Min / Auto RAM flush selector\n— Fixed unintended shader cache clearing when applying Display or Picture cards without switching engines",
+  "releaseNotes": "— Added AMD Radeon driver optimizations inside Vulkan + mode (Always-On Shader Cache, Low-Latency Flip Queue, ULPS Off & V-Sync sync)\n— Upgraded Auto RAM Flush with silent Windows Standby List hot-drop auto-trim to reduce heavy enemy-rush micro-stutter without touching active game memory",
   "mandatory": false
 }
