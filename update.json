@@ -1,6 +1,6 @@
 {
-  "version": "1.1.28",
+  "version": "1.1.29",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed GameLoop 7.0 KeyMapping presets showing (720P) suffix after the latest GameLoop update\n— Improved GameLoop 7.0 preset syncing and automatic duplicate preset cleanup",
+  "releaseNotes": "— Added automatic NVIDIA Custom Resolution creator & display toggle at max monitor refresh rate for Custom Display Resolutions\n— Added step-by-step Render Bug Fix tools in GameLoop Doctor\n— Fixed Fullscreen FPS overlay visibility and 1-click dropdown menu responsiveness",
   "mandatory": false
 }
