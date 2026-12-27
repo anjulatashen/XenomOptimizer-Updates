@@ -1,6 +1,6 @@
 {
-  "version": "1.1.32",
+  "version": "1.1.33",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Smart Monitor-Aware V-Sync in Vulkan + (auto-selects G-SYNC/VRR or NVIDIA Fast Sync for lowest latency & faster bullet registration)\n— Added Low-Latency Ethernet Boost & Reset controls in Network Optimization (disables Interrupt Moderation, EEE, Green Ethernet, Power Saving & Flow Control)\n— Added AMD Ryzen High Performance auto-detection & Disable USB Selective Suspend in Windows Advance Tweaks\n— Moved legacy Disable GameLoop CPU FrameBuffer tweak to the Legacy GameLoop Engine tab",
+  "releaseNotes": "— Faster startup & instant taskbar icon loading on Windows boot\n— Always launches centered on screen with optional Small-Screen Auto-Fit toggle in Settings\n— Upgraded Quick Allocation Presets (Auto, Light 4C/4GB, Mid 6C/6GB, High 8C/8GB & hardware-aware Xenom Recommended) with smooth text color transitions\n— Refined Style card glass bar contrast for cleaner readability",
   "mandatory": false
 }
