@@ -1,6 +1,6 @@
 {
-  "version": "1.1.29",
+  "version": "1.1.30",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added automatic NVIDIA Custom Resolution creator & display toggle at max monitor refresh rate for Custom Display Resolutions\n— Added step-by-step Render Bug Fix tools in GameLoop Doctor\n— Fixed Fullscreen FPS overlay visibility and 1-click dropdown menu responsiveness",
+  "releaseNotes": "— Added Vulkan + rendering mode with DXGI Layered Swapchain, Direct Flip, 120 FPS Frame Pacer, Adaptive V-Sync & Low Latency tuning\n— Added V-Sync 120 Hz Lock toggle for >120 Hz monitors with seamless Custom Resolution coordination\n— Added smooth zero-idle sliding animation to the Quick / 5 Min / 10 Min / Auto RAM flush selector\n— Fixed unintended shader cache clearing when applying Display or Picture cards without switching engines",
   "mandatory": false
 }
