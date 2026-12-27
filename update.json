@@ -1,6 +1,6 @@
 {
-  "version": "1.1.31",
+  "version": "1.1.32",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added AMD Radeon driver optimizations inside Vulkan + mode (Always-On Shader Cache, Low-Latency Flip Queue, ULPS Off & V-Sync sync)\n— Upgraded Auto RAM Flush with silent Windows Standby List hot-drop auto-trim to reduce heavy enemy-rush micro-stutter without touching active game memory",
+  "releaseNotes": "— Added Smart Monitor-Aware V-Sync in Vulkan + (auto-selects G-SYNC/VRR or NVIDIA Fast Sync for lowest latency & faster bullet registration)\n— Added Low-Latency Ethernet Boost & Reset controls in Network Optimization (disables Interrupt Moderation, EEE, Green Ethernet, Power Saving & Flow Control)\n— Added AMD Ryzen High Performance auto-detection & Disable USB Selective Suspend in Windows Advance Tweaks\n— Moved legacy Disable GameLoop CPU FrameBuffer tweak to the Legacy GameLoop Engine tab",
   "mandatory": false
 }
