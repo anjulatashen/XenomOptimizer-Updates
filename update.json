@@ -1,6 +1,6 @@
 {
-  "version": "1.1.35",
+  "version": "1.1.36",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Smart Apply All button now appears whenever more than one setting is modified across any Engine card without replaying its reveal animation\n— Fixed green 3-dot wave loader styling on Engine card Apply buttons so they stay vibrant while applying\n— Upgraded Apply All fill and card Apply drain wipes with crisp, edge-artifact-free gradient animations",
+  "releaseNotes": "— Permanently fixed the rare mouse cursor freeze after disabling Raw Mouse Aim and added automatic startup mouse curve protection\n— Redesigned legacy GameLoop Engine and Optimizer & Frame Gen pages with modern cards, Undo controls, Auto NVIDIA Custom Resolution sync, and translucent Preview Only notifications\n— Upgraded KeyMapping Suite into a 3-page layout featuring an interactive dark keyboard & gaming mouse visualizer with selectable mouse models and an optional Typing Test bar (zero background usage when inactive)\n— Fixed cross-card Apply button triggers when toggling Display V-Sync",
   "mandatory": false
 }
