@@ -1,6 +1,6 @@
 {
-  "version": "1.1.33",
+  "version": "1.1.34",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Faster startup & instant taskbar icon loading on Windows boot\n— Always launches centered on screen with optional Small-Screen Auto-Fit toggle in Settings\n— Upgraded Quick Allocation Presets (Auto, Light 4C/4GB, Mid 6C/6GB, High 8C/8GB & hardware-aware Xenom Recommended) with smooth text color transitions\n— Refined Style card glass bar contrast for cleaner readability",
+  "releaseNotes": "— Upgraded Boosts page with 5 presets (All Boosts, Laptop Mode, Overdrive Mode, Xenom Recommended & Stock Default) plus interactive Custom Preset saving & session Undo\n— Added live Active Engine Specification bar that updates automatically as you tune engine settings\n— Upgraded NVIDIA Power Booster to write directly to real NVIDIA driver settings without conflicting with Vulkan +\n— Added 3-dot wave loaders on all Engine card Apply buttons and smart multi-card Apply All animation",
   "mandatory": false
 }
