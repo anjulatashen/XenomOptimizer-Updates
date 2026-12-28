@@ -1,6 +1,6 @@
 {
-  "version": "1.1.34",
+  "version": "1.1.35",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Upgraded Boosts page with 5 presets (All Boosts, Laptop Mode, Overdrive Mode, Xenom Recommended & Stock Default) plus interactive Custom Preset saving & session Undo\n— Added live Active Engine Specification bar that updates automatically as you tune engine settings\n— Upgraded NVIDIA Power Booster to write directly to real NVIDIA driver settings without conflicting with Vulkan +\n— Added 3-dot wave loaders on all Engine card Apply buttons and smart multi-card Apply All animation",
+  "releaseNotes": "— Smart Apply All button now appears whenever more than one setting is modified across any Engine card without replaying its reveal animation\n— Fixed green 3-dot wave loader styling on Engine card Apply buttons so they stay vibrant while applying\n— Upgraded Apply All fill and card Apply drain wipes with crisp, edge-artifact-free gradient animations",
   "mandatory": false
 }
