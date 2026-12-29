@@ -1,6 +1,6 @@
 {
-  "version": "1.1.36",
+  "version": "1.1.37",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Permanently fixed the rare mouse cursor freeze after disabling Raw Mouse Aim and added automatic startup mouse curve protection\n— Redesigned legacy GameLoop Engine and Optimizer & Frame Gen pages with modern cards, Undo controls, Auto NVIDIA Custom Resolution sync, and translucent Preview Only notifications\n— Upgraded KeyMapping Suite into a 3-page layout featuring an interactive dark keyboard & gaming mouse visualizer with selectable mouse models and an optional Typing Test bar (zero background usage when inactive)\n— Fixed cross-card Apply button triggers when toggling Display V-Sync",
+  "releaseNotes": "— Added full AMD Optimization mode with automatic Radeon GPU detection, Adrenalin 3D tweaks, AMD Gaming Mode (Anti-Lag & ULPS), AMD Shader Cache Purge, and AMD Presets & Defaults\n— Added smooth, zero-idle-usage entrance animations across GameLoop Engine (7.0 & Legacy), PUBG In-Game Settings, Optimizer & Frame Gen, and NVIDIA/AMD Optimization\n— Fixed Xenom Recommended CPU/RAM allocation preset (keeps 2 cores free on 6+ core CPUs) and stayed-selected highlighting\n— Added Vulkan + engine pill to Dashboard GameLoop Engine & Hardware card and centered animated pagination dots on KeyMapping Suite",
   "mandatory": false
 }
