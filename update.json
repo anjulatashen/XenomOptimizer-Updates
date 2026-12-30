@@ -1,6 +1,6 @@
 {
-  "version": "1.1.43",
+  "version": "1.1.44",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Expanded NVIDIA Power Booster options and updated Xenom Recommended preset\n— General performance and smoothness improvements",
+  "releaseNotes": "— Fixed NVIDIA Power Booster toggle behavior and UI layout\n— General stability and responsiveness improvements",
   "mandatory": false
 }
