@@ -1,6 +1,6 @@
 {
-  "version": "1.1.44",
+  "version": "1.1.45",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed NVIDIA Power Booster toggle behavior and UI layout\n— General stability and responsiveness improvements",
+  "releaseNotes": "— Upgraded Xenom Boost with new Hardware & Interrupt Boost controls and cleaner UI\n— Streamlined GameLoop Doctor, sidebar navigation & smooth entrance animations",
   "mandatory": false
 }
