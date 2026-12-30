@@ -1,6 +1,6 @@
 {
-  "version": "1.1.39",
+  "version": "1.1.40",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed Auto-Switch Gaming Mode to automatically engage your saved Gaming or Ultra Gaming mode on app launch and cleanly restore Normal mode when toggled off or exited\n— Added silent background Auto RAM Flush when engaging Gaming or Ultra Gaming mode",
+  "releaseNotes": "— Redesigned the Settings page with a clean, single-page modern dark Bento layout and smooth entrance animations (no scrolling required)\n— Added smooth first-time reverse-swipe cascade entrance and tab-switch animations on Xenom Gaming Mode\n— Removed internal developer preview option from end-user Settings",
   "mandatory": false
 }
