@@ -1,6 +1,6 @@
 {
-  "version": "1.1.37",
+  "version": "1.1.38",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added full AMD Optimization mode with automatic Radeon GPU detection, Adrenalin 3D tweaks, AMD Gaming Mode (Anti-Lag & ULPS), AMD Shader Cache Purge, and AMD Presets & Defaults\n— Added smooth, zero-idle-usage entrance animations across GameLoop Engine (7.0 & Legacy), PUBG In-Game Settings, Optimizer & Frame Gen, and NVIDIA/AMD Optimization\n— Fixed Xenom Recommended CPU/RAM allocation preset (keeps 2 cores free on 6+ core CPUs) and stayed-selected highlighting\n— Added Vulkan + engine pill to Dashboard GameLoop Engine & Hardware card and centered animated pagination dots on KeyMapping Suite",
+  "releaseNotes": "— Added Xenom Gaming Mode with 3-tier Normal, Gaming, and Ultra Gaming optimization, Protected Apps exclusion manager, Auto-Switch mode, Permanent Disable Unused Windows Features toggle, and silent background Auto RAM Flush\n— Added Windows Blue Screen Killer scanner and one-click preventive BSOD & Watchdog shields\n— Upgraded System Information with instant cached loading, pixel-matched Recheck shimmer, color-coded health indicators, and one-click Fix buttons\n— Upgraded GameLoop Doctor UI with Hyper-V & Memory Integrity controls at the top, original Xenom sidebar emblem, and zero-idle background resource optimization",
   "mandatory": false
 }
