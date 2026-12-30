@@ -1,6 +1,6 @@
 {
-  "version": "1.1.42",
+  "version": "1.1.43",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Fixed in-game micro-stutter by pausing Gaming Mode background sweeps completely while GameLoop is running (0% in-game CPU overhead)\n— Fixed Windows GamingServices crash/respawn loop (Event 7034) by protecting WindowsApps packages during Gaming and Ultra Gaming modes",
+  "releaseNotes": "— Expanded NVIDIA Power Booster options and updated Xenom Recommended preset\n— General performance and smoothness improvements",
   "mandatory": false
 }
