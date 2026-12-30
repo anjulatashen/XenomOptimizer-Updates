@@ -1,6 +1,6 @@
 {
-  "version": "1.1.38",
+  "version": "1.1.39",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Xenom Gaming Mode with 3-tier Normal, Gaming, and Ultra Gaming optimization, Protected Apps exclusion manager, Auto-Switch mode, Permanent Disable Unused Windows Features toggle, and silent background Auto RAM Flush\n— Added Windows Blue Screen Killer scanner and one-click preventive BSOD & Watchdog shields\n— Upgraded System Information with instant cached loading, pixel-matched Recheck shimmer, color-coded health indicators, and one-click Fix buttons\n— Upgraded GameLoop Doctor UI with Hyper-V & Memory Integrity controls at the top, original Xenom sidebar emblem, and zero-idle background resource optimization",
+  "releaseNotes": "— Fixed Auto-Switch Gaming Mode to automatically engage your saved Gaming or Ultra Gaming mode on app launch and cleanly restore Normal mode when toggled off or exited\n— Added silent background Auto RAM Flush when engaging Gaming or Ultra Gaming mode",
   "mandatory": false
 }
