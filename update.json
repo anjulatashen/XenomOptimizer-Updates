@@ -1,6 +1,6 @@
 {
-  "version": "1.1.41",
+  "version": "1.1.42",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Refined the single-page Settings layout with balanced General, Data Directories, Updates, Previous Versions, and centered LAG KILLER BY XENOM About cards (no scrolling required)",
+  "releaseNotes": "— Fixed in-game micro-stutter by pausing Gaming Mode background sweeps completely while GameLoop is running (0% in-game CPU overhead)\n— Fixed Windows GamingServices crash/respawn loop (Event 7034) by protecting WindowsApps packages during Gaming and Ultra Gaming modes",
   "mandatory": false
 }
