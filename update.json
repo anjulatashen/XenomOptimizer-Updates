@@ -1,6 +1,6 @@
 {
-  "version": "1.1.46",
+  "version": "1.1.47",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Modernized Network Optimization, Safe Junk Cleaner & Backup UI\n— Fixed sidebar active tab indicator alignment",
+  "releaseNotes": "— Redesigned KeyMapping Suite UI with search & improved controls\n— Added GameLoop auto-startup control in Settings\n— Minor UI polish and bug fixes",
   "mandatory": false
 }
