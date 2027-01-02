@@ -2,5 +2,6 @@
   "version": "1.1.48",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
   "releaseNotes": "— Added Deep Uninstaller with full leftover file & registry cleanup\n— Upgraded Network Optimization with 1-click Gaming DNS & live ping test\n— Fixed Gaming Mode stability & refined KeyMapping and update UI",
-  "mandatory": false
+  "mandatory": false,
+  "maxInstalls": 100
 }
