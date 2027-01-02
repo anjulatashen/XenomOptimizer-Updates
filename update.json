@@ -1,9 +1,9 @@
 {
-  "version": "1.1.48",
+  "version": "1.1.49",
   "downloadUrl": "https://github.com/anjulatashen/XenomOptimizer-Updates/releases/latest/download/XenomOptimizer-Update.zip",
-  "releaseNotes": "— Added Deep Uninstaller with full leftover file & registry cleanup\n— Upgraded Network Optimization with 1-click Gaming DNS & live ping test\n— Fixed Gaming Mode stability & refined KeyMapping and update UI",
-  "mandatory": false,
-  "minVersion": "1.1.48",
+  "releaseNotes": "— Drivers Hub now remembers your completed driver scan across restarts\n— Added Show Driver Scanner toggle & improved Previous Versions selector in Settings\n— Redesigned Optimization Guide UI and improved security & update integrity",
+  "mandatory": true,
+  "minVersion": "1.1.49",
   "maxInstalls": 100,
-  "sha256": "DC0FD30828E0BF0489DBDAAB1462342CF24AB7B6A72F1EC532D60355C9536CA7"
+  "sha256": "23AF50E7DA2C784F189C50954D3F0F59AA9EB1A2C86AA9AA200211A5D89BE7B5"
 }
